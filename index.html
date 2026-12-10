@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spike Up Kids · Volleyball that builds character</title>
+  <meta name="description" content="Spike Up Kids: free after-school volleyball lessons for primary students, led by Jordana, an 11th-grade player. Skills on the court, character for life.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Language switch (pure CSS): unchecked = English, checked = Español -->
+  <input type="checkbox" id="lang-toggle" class="lang-input" aria-label="Español / English">
+
+  <!-- Reusable volleyball drawing -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true">
+    <symbol id="ball" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#fff" stroke="currentColor" stroke-width="5"/>
+      <path d="M50 4 C 36 30, 38 58, 50 96" fill="none" stroke="currentColor" stroke-width="5"/>
+      <path d="M8 34 C 36 40, 64 34, 90 22" fill="none" stroke="currentColor" stroke-width="5"/>
+      <path d="M14 76 C 40 62, 66 62, 92 70" fill="none" stroke="currentColor" stroke-width="5"/>
+    </symbol>
+  </svg>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav">
+    <a href="#home" class="logo">
+      <svg class="logo-ball" aria-hidden="true"><use href="#ball"/></svg>
+      Spike Up <span>Kids</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#home"><span class="en">Home</span><span class="es">Inicio</span></a>
+      <a href="#about"><span class="en">About Jordana</span><span class="es">Sobre Jordana</span></a>
+      <a href="#why"><span class="en">The Program</span><span class="es">El Programa</span></a>
+      <a href="#learn"><span class="en">Values</span><span class="es">Valores</span></a>
+      <a href="#gallery"><span class="en">Gallery</span><span class="es">Galería</span></a>
+      <a href="#join" class="nav-cta"><span class="en">Join</span><span class="es">Únete</span></a>
+    </nav>
+    <label for="lang-toggle" class="lang-btn" title="Change language / Cambiar idioma">
+      <span class="en">ES</span><span class="es">EN</span>
+    </label>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HOME / HERO ============ -->
+    <section id="home" class="hero">
+      <div class="court-lines speed-slow" aria-hidden="true"></div>
+      <svg class="float-ball b1 speed-fast" aria-hidden="true"><use href="#ball"/></svg>
+      <svg class="float-ball b2 speed-slow" aria-hidden="true"><use href="#ball"/></svg>
+      <svg class="float-ball b3 speed-faster" aria-hidden="true"><use href="#ball"/></svg>
+      <span class="giant-word speed-slow" aria-hidden="true">SPIKE</span>
+
+      <div class="hero-content">
+        <p class="eyebrow">
+          <span class="en">Free after-school volleyball</span>
+          <span class="es">Voleibol gratis después de clases</span>
+        </p>
+        <h1>
+          <span class="en">More than<br><em>a game.</em></span>
+          <span class="es">Más que<br><em>un juego.</em></span>
+        </h1>
+        <p class="hero-sub">
+          <span class="en">Volleyball lessons for primary students that build athletes <strong>and</strong> character.</span>
+          <span class="es">Clases de voleibol para niños de primaria que forman atletas <strong>y</strong> carácter.</span>
+        </p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-yellow"><span class="en">Meet Jordana</span><span class="es">Conoce a Jordana</span></a>
+          <a href="#join" class="btn btn-outline"><span class="en">Join the program</span><span class="es">Únete al programa</span></a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span class="en">Scroll</span><span class="es">Desliza</span> ↓
+      </a>
+    </section>
+
+    <!-- ============ 2. ABOUT JORDANA ============ -->
+    <section id="about" class="about">
+      <span class="giant-number speed-slow" aria-hidden="true">11</span>
+      <svg class="float-ball b4 speed-faster" aria-hidden="true"><use href="#ball"/></svg>
+
+      <div class="container about-grid">
+        <!-- PHOTO PLACEHOLDER: replace this div with <img src="images/jordana.jpg" alt="Jordana playing volleyball" class="about-photo"> -->
+        <div class="photo-slot about-photo reveal speed-mid">
+          <span>📷</span>
+          <span class="en">Photo of Jordana</span><span class="es">Foto de Jordana</span>
+        </div>
+
+        <div class="about-text reveal">
+          <p class="eyebrow dark"><span class="en">Meet the coach</span><span class="es">Conoce a la coach</span></p>
+          <h2><span class="en">Hi, I'm Jordana!</span><span class="es">¡Hola, soy Jordana!</span></h2>
+          <p class="en">I'm in 11th grade and I've been playing volleyball for six years. I started in a school club when I was ten, and the court quickly became my second home. Today I play outside hitter for my club team.</p>
+          <p class="es">Estoy en 11.º grado y juego voleibol desde hace seis años. Empecé en un club escolar cuando tenía diez años y la cancha se volvió mi segunda casa. Hoy juego como atacante externa en mi club.</p>
+          <p class="en">Volleyball taught me much more than how to spike. It taught me to trust my teammates, to keep going after a lost point, and to lead by example. Now I want to share that with kids who don't always get the chance to play.</p>
+          <p class="es">El voleibol me enseñó mucho más que rematar. Me enseñó a confiar en mi equipo, a seguir después de un punto perdido y a liderar con el ejemplo. Ahora quiero compartir eso con niños que no siempre tienen la oportunidad de jugar.</p>
+          <blockquote>
+            <span class="en">"My favorite moment? Winning the regional semifinal after being down two sets. We never stopped believing."</span>
+            <span class="es">"¿Mi momento favorito? Ganar la semifinal regional después de ir perdiendo dos sets. Nunca dejamos de creer."</span>
+          </blockquote>
+        </div>
+      </div>
+
+      <ul class="container facts">
+        <li class="fact reveal"><strong>11</strong><span class="en">Grade</span><span class="es">Grado</span></li>
+        <li class="fact reveal"><strong>6</strong><span class="en">Years playing</span><span class="es">Años jugando</span></li>
+        <li class="fact reveal"><strong>3</strong><span class="en">Regional finals</span><span class="es">Finales regionales</span></li>
+        <li class="fact reveal"><strong>#7</strong><span class="en">Club jersey</span><span class="es">Camiseta del club</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ 3. THE IDEA / WHY ============ -->
+    <section id="why" class="why slant">
+      <div class="net-pattern speed-slow" aria-hidden="true"></div>
+      <span class="giant-word light speed-fast" aria-hidden="true">TEAM</span>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="en">The idea</span><span class="es">La idea</span></p>
+          <h2><span class="en">Why Spike Up Kids?</span><span class="es">¿Por qué Spike Up Kids?</span></h2>
+          <p class="lead">
+            <span class="en">Many primary students never get to play a team sport. Some families have no child care after school. Spike Up Kids turns that time into an hour that is active, safe and fun.</span>
+            <span class="es">Muchos niños de primaria nunca practican un deporte de equipo. Algunas familias no tienen quién cuide a sus hijos después de clases. Spike Up Kids convierte ese tiempo en una hora activa, segura y divertida.</span>
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card card-orange reveal">
+            <div class="card-icon">🏐</div>
+            <h3><span class="en">Access to sport</span><span class="es">Acceso al deporte</span></h3>
+            <p class="en">Free lessons for kids who don't have a club, equipment or a ride to practice.</p>
+            <p class="es">Clases gratis para niños que no tienen club, equipo o cómo llegar a un entrenamiento.</p>
+          </article>
+          <article class="card card-yellow reveal speed-mid">
+            <div class="card-icon">🏫</div>
+            <h3><span class="en">Safe after-school time</span><span class="es">Tiempo seguro después de clases</span></h3>
+            <p class="en">A supervised, active space while parents are still at work.</p>
+            <p class="es">Un espacio supervisado y activo mientras los padres siguen trabajando.</p>
+          </article>
+          <article class="card card-teal reveal">
+            <div class="card-icon">⭐</div>
+            <h3><span class="en">A role model nearby</span><span class="es">Un ejemplo cercano</span></h3>
+            <p class="en">An older student who shows that effort, kindness and teamwork pay off.</p>
+            <p class="es">Una estudiante mayor que demuestra que el esfuerzo, la amabilidad y el trabajo en equipo valen la pena.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. WHAT KIDS LEARN ============ -->
+    <section id="learn" class="learn">
+      <svg class="float-ball b5 speed-faster" aria-hidden="true"><use href="#ball"/></svg>
+      <span class="giant-word outline speed-slow" aria-hidden="true">GROW</span>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow dark"><span class="en">What kids learn</span><span class="es">Lo que aprenden</span></p>
+          <h2><span class="en">Skills for the court.<br>Values for life.</span><span class="es">Habilidades para la cancha.<br>Valores para la vida.</span></h2>
+        </div>
+
+        <div class="learn-grid">
+          <div class="learn-col col-court reveal">
+            <h3><span class="en">On the court</span><span class="es">En la cancha</span></h3>
+            <ul class="pill-list">
+              <li><span class="en">Passing (bump)</span><span class="es">Recepción (antebrazo)</span></li>
+              <li><span class="en">Setting</span><span class="es">Colocación (toque de dedos)</span></li>
+              <li><span class="en">Serving</span><span class="es">Saque</span></li>
+              <li><span class="en">Footwork &amp; ready position</span><span class="es">Desplazamientos y posición básica</span></li>
+              <li><span class="en">Basic rules &amp; rotations</span><span class="es">Reglas básicas y rotaciones</span></li>
+              <li><span class="en">Fun mini-games</span><span class="es">Mini juegos divertidos</span></li>
+            </ul>
+          </div>
+          <div class="learn-col col-life reveal speed-mid">
+            <h3><span class="en">Off the court</span><span class="es">Fuera de la cancha</span></h3>
+            <ul class="pill-list">
+              <li><span class="en">🤝 Teamwork</span><span class="es">🤝 Trabajo en equipo</span></li>
+              <li><span class="en">🗣️ Communication</span><span class="es">🗣️ Comunicación</span></li>
+              <li><span class="en">🙌 Respect</span><span class="es">🙌 Respeto</span></li>
+              <li><span class="en">💪 Resilience</span><span class="es">💪 Resiliencia</span></li>
+              <li><span class="en">🌟 Confidence</span><span class="es">🌟 Confianza</span></li>
+              <li><span class="en">🧭 Leadership</span><span class="es">🧭 Liderazgo</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. A TYPICAL SESSION ============ -->
+    <section id="session" class="session slant">
+      <svg class="float-ball b6 speed-slow" aria-hidden="true"><use href="#ball"/></svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow dark"><span class="en">A typical session</span><span class="es">Una sesión típica</span></p>
+          <h2><span class="en">One hour, four steps</span><span class="es">Una hora, cuatro pasos</span></h2>
+        </div>
+        <ol class="timeline">
+          <li class="step reveal">
+            <span class="step-time">10'</span>
+            <h3><span class="en">Warm-up</span><span class="es">Calentamiento</span></h3>
+            <p class="en">Games, running and stretching to wake up the body.</p>
+            <p class="es">Juegos, carreras y estiramientos para activar el cuerpo.</p>
+          </li>
+          <li class="step reveal speed-mid">
+            <span class="step-time">20'</span>
+            <h3><span class="en">Skill drill</span><span class="es">Ejercicio técnico</span></h3>
+            <p class="en">One skill per day, practiced in pairs and small groups.</p>
+            <p class="es">Una habilidad por día, practicada en parejas y grupos pequeños.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-time">20'</span>
+            <h3><span class="en">Team game</span><span class="es">Juego en equipo</span></h3>
+            <p class="en">Mini matches where everyone plays and everyone touches the ball.</p>
+            <p class="es">Mini partidos donde todos juegan y todos tocan el balón.</p>
+          </li>
+          <li class="step reveal speed-mid">
+            <span class="step-time">10'</span>
+            <h3><span class="en">Team circle</span><span class="es">Círculo de equipo</span></h3>
+            <p class="en">A short talk about the "value of the day" and a team cheer.</p>
+            <p class="es">Una charla corta sobre el "valor del día" y un grito de equipo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 6. GALLERY ============ -->
+    <section id="gallery" class="gallery">
+      <span class="giant-word outline-blue speed-fast" aria-hidden="true">PLAY</span>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow dark"><span class="en">Gallery</span><span class="es">Galería</span></p>
+          <h2><span class="en">Moments on the court</span><span class="es">Momentos en la cancha</span></h2>
+        </div>
+
+        <!--
+          PHOTO PLACEHOLDERS: to add a photo, put the file in the images/ folder and
+          replace a <div class="photo-slot">…</div> with:
+          <img src="images/photo1.jpg" alt="Short description of the photo">
+        -->
+        <div class="gallery-grid">
+          <figure class="g-item tall reveal">
+            <div class="photo-slot c1"><span>📷</span><span class="en">Photo 1</span><span class="es">Foto 1</span></div>
+            <figcaption><span class="en">Game day</span><span class="es">Día de partido</span></figcaption>
+          </figure>
+          <figure class="g-item reveal speed-mid">
+            <div class="photo-slot c2"><span>📷</span><span class="en">Photo 2</span><span class="es">Foto 2</span></div>
+            <figcaption><span class="en">Serving practice</span><span class="es">Práctica de saque</span></figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo-slot c3"><span>📷</span><span class="en">Photo 3</span><span class="es">Foto 3</span></div>
+            <figcaption><span class="en">Team huddle</span><span class="es">Reunión de equipo</span></figcaption>
+          </figure>
+          <figure class="g-item wide reveal">
+            <div class="photo-slot c4"><span>📷</span><span class="en">Photo 4</span><span class="es">Foto 4</span></div>
+            <figcaption><span class="en">First lesson with the kids</span><span class="es">Primera clase con los niños</span></figcaption>
+          </figure>
+          <figure class="g-item reveal speed-mid">
+            <div class="photo-slot c5"><span>📷</span><span class="en">Photo 5</span><span class="es">Foto 5</span></div>
+            <figcaption><span class="en">The big spike</span><span class="es">El gran remate</span></figcaption>
+          </figure>
+          <figure class="g-item tall reveal">
+            <div class="photo-slot c1"><span>📷</span><span class="en">Photo 6</span><span class="es">Foto 6</span></div>
+            <figcaption><span class="en">Celebrating together</span><span class="es">Celebrando juntos</span></figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo-slot c3"><span>📷</span><span class="en">Photo 7</span><span class="es">Foto 7</span></div>
+            <figcaption><span class="en">High fives</span><span class="es">¡Choca esos cinco!</span></figcaption>
+          </figure>
+          <figure class="g-item wide reveal speed-mid">
+            <div class="photo-slot c2"><span>📷</span><span class="en">Photo 8</span><span class="es">Foto 8</span></div>
+            <figcaption><span class="en">Setting drill</span><span class="es">Ejercicio de colocación</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. JOIN / CONTACT ============ -->
+    <section id="join" class="join slant">
+      <svg class="float-ball b7 speed-faster" aria-hidden="true"><use href="#ball"/></svg>
+      <svg class="float-ball b8 speed-slow" aria-hidden="true"><use href="#ball"/></svg>
+      <div class="container join-box reveal">
+        <h2><span class="en">Join Spike Up Kids!</span><span class="es">¡Únete a Spike Up Kids!</span></h2>
+        <p class="lead">
+          <span class="en">Are you a parent, teacher or school that wants volleyball lessons for primary students? Let's talk!</span>
+          <span class="es">¿Eres padre, madre, maestro o escuela y te gustaría tener clases de voleibol para niños de primaria? ¡Hablemos!</span>
+        </p>
+        <ul class="join-list">
+          <li><span class="en">👧 Ages 6–11</span><span class="es">👧 Edades de 6 a 11 años</span></li>
+          <li><span class="en">🆓 Free of charge</span><span class="es">🆓 Totalmente gratis</span></li>
+          <li><span class="en">🏐 No experience needed</span><span class="es">🏐 No se necesita experiencia</span></li>
+        </ul>
+        <!-- CONTACT EMAIL: replace your-email@example.com with the real address (two places below) -->
+        <a href="mailto:your-email@example.com?subject=Spike%20Up%20Kids" class="btn btn-yellow btn-big">
+          <span class="en">✉️ Contact us</span><span class="es">✉️ Contáctanos</span>
+        </a>
+        <p class="email-note">your-email@example.com</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="footer-quote">
+      <span class="en">"Teamwork makes the dream work."</span>
+      <span class="es">"El trabajo en equipo hace realidad los sueños."</span>
+    </p>
+    <p class="footer-small">© 2026 Spike Up Kids ·
+      <span class="en">Made with 💛 by Jordana</span><span class="es">Hecho con 💛 por Jordana</span>
+    </p>
+  </footer>
+
+</body>
+</html>
