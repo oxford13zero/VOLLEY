@@ -168,6 +168,16 @@ section { position: relative; overflow: clip; scroll-margin-top: var(--nav-h); }
     linear-gradient(135deg, var(--blue) 0%, #0b3fd1 55%, var(--teal) 130%);
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--slant)), 0 100%);
 }
+.photo-bg {
+  position: absolute; inset: -15% 0;
+  background-size: cover;
+  background-position: center 35%;
+  filter: grayscale(1) contrast(1.15);
+  mix-blend-mode: luminosity;
+  opacity: .35;
+  z-index: 0;
+  pointer-events: none;
+}
 .court-lines {
   position: absolute; inset: -20% -10%;
   background-image:
@@ -461,6 +471,8 @@ figcaption {
 }
 .footer-quote { font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--yellow); margin-top: 1rem; }
 .footer-small { opacity: .75; font-size: .9rem; margin: 0; }
+.footer-credit { opacity: .55; font-size: .8rem; margin: .6rem 0 0; }
+.footer-credit a { color: inherit; }
 
 /* =========================================================
    PARALLAX: layers move at different speeds while scrolling.

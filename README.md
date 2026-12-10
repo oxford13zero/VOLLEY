@@ -32,3 +32,7 @@ All of these are marked with `<!-- ... -->` comments in `index.html`.
 
 Text in English is inside `class="en"` elements; the Spanish version is right next to it in
 `class="es"`. Edit both when changing text.
+
+## Photo credits
+- `images/bg-play.jpg`: "A volley ball match between male and female Volleyball players" by Mayor Daniel,
+  Wikimedia Commons, CC0 (public domain dedication).
