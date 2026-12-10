@@ -1,7 +1,7 @@
 # VOLLEY · Spike Up Kids
 
 A one-page website for **Spike Up Kids**: free after-school volleyball lessons for primary
-students, led by Jordana (11th grade). Built with plain HTML and CSS, with no JavaScript.
+students, led by an 11th-grade volleyball player. Built with plain HTML and CSS, with no JavaScript.
 
 ## How to view it
 Open `index.html` in any web browser.
@@ -23,7 +23,7 @@ images/          put real photos here
 ## Things to update later
 All of these are marked with `<!-- ... -->` comments in `index.html`.
 
-1. **Jordana's details:** the story, quote and quick facts in the "About" section are
+1. **The coach's details:** the story, quote and quick facts in the "About" section are
    placeholder text.
 2. **Photos:** copy photos into `images/`, then replace each
    `<div class="photo-slot">…</div>` with
